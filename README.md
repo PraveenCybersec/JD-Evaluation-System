@@ -142,6 +142,4 @@ BCA Student | Cybersecurity Enthusiast | Security Analyst
 
 
 
----
 
-*Built to solve a real job-search problem using AI and Python.*
