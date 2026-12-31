@@ -1,0 +1,9 @@
+{
+  "name": "Candidate Name",
+  "education": "Degree, institution, status and expected graduation date",
+  "experience": "Accurately describe internships or employment, including dates",
+  "skills": ["Python", "Nmap", "Burp Suite"],
+  "projects": ["Project name: what you built and what you personally did"],
+  "certifications": ["Certification name"],
+  "notes": "Optional context and skills you are still learning"
+}
